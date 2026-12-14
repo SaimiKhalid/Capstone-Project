@@ -281,31 +281,7 @@ The following functionalities are tested through FastAPI Swagger UI:
 4. Update an existing country record.
 5. Delete a country record.
 
-The complete pipeline is validated using the SQLite database, exported CSV file, and generated scatter plot.
-
-## 💡 Key Learning Outcomes
-
-- Web scraping using BeautifulSoup.
-- HTTP communication using Requests.
-- Object-Oriented Programming in Python.
-- SQLite database design and CRUD operations.
-- Natural primary key implementation.
-- RESTful API development using FastAPI.
-- Data validation using Pydantic.
-- Data processing using Pandas.
-- CSV file generation.
-- Data visualization using Matplotlib.
-- End-to-end data pipeline integration.
-
-## 🔮 Future Enhancements
-
-- Expand scraping to include all available countries.
-- Implement automated scheduled data collection.
-- Add logging and exception handling.
-- Introduce automated unit and integration testing.
-- Add pagination, filtering, and sorting to API endpoints.
-- Develop an interactive dashboard using Streamlit.
-- Deploy the FastAPI application to a cloud platform.
+The complete pipeline is validated using the SQLite database, exported CSV file, and generated scatter plot
 
 ## 👨‍💻 Project Information
 
